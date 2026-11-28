@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="logo" href="#home">Your Name</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <h1>I build websites that are fast, clear and easy to use.</h1>
+          <p>Hi, I'm Your Name, a web developer based in Your City. I help businesses turn ideas into working products.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <!-- Photo lagane ke liye is div ko replace karein:
+             <img class="avatar" src="photo.jpg" alt="Your Name"> -->
+        <div class="avatar" aria-hidden="true">YN</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <h2>About me</h2>
+        <div>
+          <p>Write two or three lines about yourself: what you study or do, what kind of work you enjoy, and what makes you good at it.</p>
+          <p>Add one real achievement here, such as a project you shipped or a problem you solved for a client.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-tint" id="skills">
+      <div class="container two-col">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>Frontend</dt>
+            <dd>HTML, CSS, JavaScript, React</dd>
+          </div>
+          <div>
+            <dt>Backend</dt>
+            <dd>Node.js, Express, REST APIs</dd>
+          </div>
+          <div>
+            <dt>Database</dt>
+            <dd>MongoDB, MySQL</dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd>Git, GitHub, VS Code, Figma</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <div class="thumb thumb-1" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Online Store</h3>
+              <p>A shopping website with product search, cart and checkout.</p>
+              <p class="tech">React, Node.js, MongoDB</p>
+              <a href="#">View Online Store</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb thumb-2" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Task Manager</h3>
+              <p>An app for teams to assign work and track progress.</p>
+              <p class="tech">JavaScript, Express, MySQL</p>
+              <a href="#">View Task Manager</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="thumb thumb-3" aria-hidden="true"></div>
+            <div class="project-body">
+              <h3>Restaurant Website</h3>
+              <p>A responsive site with a menu, gallery and booking details.</p>
+              <p class="tech">HTML, CSS</p>
+              <a href="#">View Restaurant Website</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-tint" id="experience">
+      <div class="container two-col">
+        <h2>Experience</h2>
+        <ul class="timeline">
+          <li>
+            <h3>Web Developer, Company Name</h3>
+            <p class="date">2025 to present</p>
+            <p>Describe what you built and the result it produced.</p>
+          </li>
+          <li>
+            <h3>Intern, Company Name</h3>
+            <p class="date">2024</p>
+            <p>Describe your main responsibility and what you learned.</p>
+          </li>
+          <li>
+            <h3>BS Software Engineering, University Name</h3>
+            <p class="date">2022 to 2026</p>
+            <p>Mention a relevant course, project or activity.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Have a project in mind?</h2>
+        <p>Send me a short message about what you need.</p>
+        <a class="btn btn-primary" href="mailto:you@example.com">Email me</a>
+        <ul class="socials">
+          <li><a href="https://github.com/">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          <li><a href="https://wa.me/920000000000">WhatsApp</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Your Name</p>
+    </div>
+  </footer>
+
+</body>
+</html>
